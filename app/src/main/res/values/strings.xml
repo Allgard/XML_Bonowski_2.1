@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">XML_Klausur_Bonowski_2</string>
+    <string name="anmeldung">Anmeldung</string>
+    <string name="name">Kevin Bonowski</string>
+    <string name="passwort">Passwort</string>
+    <string name="passwort_vergessen">Passwort vergessen? Hier klicken.</string>
+    <string name="anmeldenBtn">ANMELDEN</string>
+    <string name="facebookBtn">FACEBOOK</string>
+    <string name="twitterBtn">TWITTER</string>
+    <string name="account_anlegen">Account anlegen?</string>
+    <string name="registrierenBtn">REGISTRIEREN</string>
+</resources>
